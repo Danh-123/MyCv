@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio - Nguyen Cao Thanh Danh</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
   <!-- Header -->
@@ -14,7 +15,8 @@
       <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -24,8 +26,8 @@
   <section id="home" class="hero">
     <div class="hero-text">
       <h1 class="name-title">
-  <div class="intro">Hi, I’m</div>
-  <div class="fullname" id="animated-name">
+        <div class="intro">Hi, I’m</div>
+        <div class="fullname" id="animated-name">
           <span class="letter">N</span><span class="letter">g</span><span class="letter">u</span><span class="letter">y</span><span class="letter">e</span><span class="letter">n</span>
           <span class="letter"> </span>
           <span class="letter">C</span><span class="letter">a</span><span class="letter">o</span>
@@ -35,23 +37,23 @@
           <span class="letter">D</span><span class="letter">a</span><span class="letter">n</span><span class="letter">h</span>
         </div>
       </h1>
-      <p>Computer Science Student – Class 24CT114 | Passionate about Web Development & Technology</p>
+      <p>Computer Science Student | Aspiring Front-End Developer | Passionate about Web Development</p>
 
       <div class="socials">
         <!-- TikTok -->
-        <a href="#" class="icon">
+        <a href="https://www.tiktok.com/@yourprofile" class="icon">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><path d="M192,92a52,52,0,0,1-52-52V24a12,12,0,0,0-24,0V160a28,28,0,1,1-28-28,12,12,0,0,0,0-24,52,52,0,1,0,52,52V112.7A75.8,75.8,0,0,0,192,116a12,12,0,0,0,0-24Z"/></svg>
         </a>
         <!-- Facebook -->
-        <a href="#" class="icon">
+        <a href="https://www.facebook.com/yourprofile" class="icon">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2c0-2 1.2-3.1 3-3.1.9 0 1.8.2 1.8.2v2h-1c-1 0-1.3.6-1.3 1.2v1.7h2.3l-.4 3h-1.9v7A10 10 0 0 0 22 12Z"/></svg>
         </a>
         <!-- Instagram -->
-        <a href="#" class="icon">
+        <a href="https://www.instagram.com/yourprofile" class="icon">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.8-.9a1.1 1.1 0 11-2.2 0 1.1 1.1 0 012.2 0z"/></svg>
         </a>
         <!-- YouTube -->
-        <a href="#" class="icon">
+        <a href="https://www.youtube.com/yourprofile" class="icon">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M549.7 124.1c-6.3-23.7-24.9-42.4-48.6-48.7C458.1 64 288 64 288 64s-170.1 0-213.1 11.4c-23.7 6.3-42.3 25-48.6 48.7C16.9 167.2 16.9 256 16.9 256s0 88.8 9.4 131.9c6.3 23.7 24.9 42.4 48.6 48.7C117.9 448 288 448 288 448s170.1 0 213.1-11.4c23.7-6.3 42.3-25 48.6-48.7 9.4-43.1 9.4-131.9 9.4-131.9s0-88.8-9.4-131.9zM232 338V174l142 82-142 82z"/></svg>
         </a>
       </div>
@@ -60,140 +62,180 @@
     </div>
 
     <div class="hero-img">
-      <img src="Image/Anh.png" alt="Profile">
+      <img src="Image/Anh.png" alt="Nguyen Cao Thanh Danh Profile" loading="lazy">
     </div>
   </section>
 
   <!-- About Section -->
-  <section id="about" class="about">
-    <div class="about-img">
-      <img src="Image/Anh.png" alt="Profile" loading="lazy">
-    </div>
-    <div class="about-text">
-      <h2 id="about-title">About <span>Me</span><span class="heading-underline" id="about-underline" aria-hidden="true"></span></h2>
-      <h3>University Student</h3>
-      <p>
-        I am a Computer Science student at Lac Hong University (LHU). 
-        Currently, I am building my skills in web design, programming, and technology solutions. 
-        I enjoy exploring new technologies, especially web and application development. 
-        This portfolio showcases some of my highlighted learning projects.
-      </p>
-      <a href="#" class="btn">See more</a>
-    </div>
-  </section>
+<section id="about" class="about">
+  <div class="about-img">
+    <img src="Image/Anh.png" alt="Nguyen Cao Thanh Danh" loading="lazy">
+  </div>
 
-  <!-- Services Section -->
-  <section id="services" class="services">
-  <h2 id="services-title">Our <span>Services</span><span class="heading-underline" id="services-underline" aria-hidden="true"></span></h2>
-    <div class="service-cards">
-      <!-- Card 1 - Code -->
-      <div class="card">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
-        <h3>Front-End Development</h3>
-        <p>Creating responsive and user-friendly websites with modern design. I focus on clean code and smooth user experiences.</p>
-        <a href="#">Read more</a>
-      </div>
-      <!-- Card 2 - Server -->
-      <div class="card">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 4h16v4H4V4zm0 6h16v4H4v-4zm0 6h16v4H4v-4z"/></svg>
-        <h3>Web Development</h3>
-        <p>Building functional web applications using HTML, CSS, and JavaScript. I aim for performance, scalability, and usability.</p>
-        <a href="#">Read more</a>
-      </div>
-      <!-- Card 3 - Pen Tool -->
-      <div class="card">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.1 2.3l7.6 7.6-4.2 4.2-7.6-7.6 4.2-4.2zM3 17.2l6.9-1.9 7.1-7.1-3.2-3.2-7.1 7.1L3 17.2zm0 4.8h18v-2H3v2z"/></svg>
-        <h3>UI/UX Design</h3>
-        <p>Designing intuitive interfaces with attention to detail. From wireframes to prototypes, I ensure designs are practical.</p>
-        <a href="#">Read more</a>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-  <h2 id="project-title">My <span>Project</span><span class="heading-underline" id="project-underline" aria-hidden="true"></span></h2>
-    <p>Here are some of my highlighted works and learning projects.</p>
+  <div class="about-text">
+    <h2 id="about-title">About <span>Me</span><span class="heading-underline" id="about-underline" aria-hidden="true"></span></h2>
+
+    <h3>Personal Information</h3>
+    <p>
+      <i class="fa-solid fa-user"></i> <strong>Name:</strong> Nguyen Cao Thanh Danh<br>
+      <i class="fa-solid fa-cake-candles"></i> <strong>Date of Birth:</strong> 20/12/2005<br>
+      <i class="fa-solid fa-phone"></i> <strong>Phone:</strong> +84 849 092280<br>
+      <i class="fa-solid fa-envelope"></i> <strong>Email:</strong> thanh.danh@gmail.com<br>
+      <i class="fa-solid fa-location-dot"></i> <strong>Address:</strong> Bien Hoa, Dong Nai, Vietnam
+    </p>
+
+    <h3>Career Objective</h3>
+    <p>
+      Aspiring to become a skilled Front-End Developer, I aim to contribute to innovative web development projects by creating responsive, user-friendly interfaces and leveraging modern technologies to enhance user experiences.
+    </p>
+
+    <h3>Education</h3>
+    <p>
+      <strong>Lac Hong University</strong><br>
+      <strong>Bachelor of Computer Science</strong><br>
+      <em>09/2024 – Present</em><br>
+      - Currently pursuing a degree with a focus on web development and software engineering.<br>
+      - GPA: 3.5/4.0 (expected, based on initial coursework).
+    </p>
+
+    <a href="#" class="btn">See more</a>
+  </div>
+</section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2 id="project-title">My <span>Projects</span><span class="heading-underline" id="project-underline" aria-hidden="true"></span></h2>
+    <p>Below are selected projects showcasing my skills in web development and UI/UX design.</p>
 
     <div class="project-grid">
-
-      <!-- Card 1 -->
+      <!-- Project 1 -->
       <div class="card">
-        <img src="Image/70052f80-a3bc-4058-8f71-43ef003e9a60.jpg" alt="Portfolio" loading="lazy">
+        <img src="Image/dark-card-ui-kit.jpg" alt="Personal Portfolio" loading="lazy">
         <div class="card-content">
-          <h3>Personal Portfolio</h3>
+          <h3>Personal Portfolio Website</h3>
           <div class="tags">
             <span class="tag">HTML/CSS</span>
-            <span class="tag">Responsive</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive Design</span>
           </div>
-          <p>A minimalist portfolio showcasing skills, projects, and contact details.</p>
+          <p>
+            Developed a responsive portfolio website to showcase skills and projects.<br>
+            Result: Improved user engagement with clean design and smooth navigation.
+          </p>
           <a href="#" class="btn">View Project</a>
         </div>
       </div>
 
-      <!-- Card 2 -->
+      <!-- Project 2 -->
       <div class="card">
-        <img src="Image/70052f80-a3bc-4058-8f71-43ef003e9a60.jpg" alt="Blog" loading="lazy">
+        <img src="Image/original-16afa9e0521c108110873b00b8e69912.webp" alt="Tech News Blog" loading="lazy">
         <div class="card-content">
           <h3>Tech News Blog</h3>
           <div class="tags">
-            <span class="tag">CMS</span>
-            <span class="tag">Dark Mode</span>
-          </div>
-          <p>A blog sharing the latest tech news with dark mode and smooth scrolling.</p>
-          <a href="#" class="btn">View Project</a>
-        </div>
-      </div>
-
-      <!-- Card 3 -->
-      <div class="card">
-        <img src="Image/70052f80-a3bc-4058-8f71-43ef003e9a60.jpg" alt="To-Do App" loading="lazy">
-        <div class="card-content">
-          <h3>To-Do List App</h3>
-          <div class="tags">
-            <span class="tag">App</span>
+            <span class="tag">HTML/CSS</span>
             <span class="tag">JavaScript</span>
+            <span class="tag">CMS Integration</span>
           </div>
-          <p>A simple task management tool with add, delete, and complete features.</p>
+          <p>
+            Built a blog platform for tech news with dark mode and smooth scrolling.<br>
+            Result: Achieved 30% faster page load times with optimized code.
+          </p>
           <a href="#" class="btn">View Project</a>
         </div>
       </div>
 
-      <!-- Card 4 -->
+      <!-- Project 3 -->
       <div class="card">
-        <img src="Image/70052f80-a3bc-4058-8f71-43ef003e9a60.jpg" alt="Car Website" loading="lazy">
+        <img src="Image/original-a043c10aa67426043a420b00c7755cf9.webp" alt="To-Do List App" loading="lazy">
+        <div class="card-content">
+          <h3>To-Do List Application</h3>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">Local Storage</span>
+          </div>
+          <p>
+            Created a task management app with features to add, delete, and mark tasks.<br>
+            Result: Enhanced productivity for users with intuitive interface.
+          </p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="card">
+        <img src="Image/original-da543a271d34614043b8d10165d5ab73.webp" alt="Luxury Car Website" loading="lazy">
         <div class="card-content">
           <h3>Luxury Car Website</h3>
           <div class="tags">
-            <span class="tag">UI/UX</span>
-            <span class="tag">Gallery</span>
+            <span class="tag">UI/UX Design</span>
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
           </div>
-          <p>A modern responsive website for luxury cars with gallery and booking form.</p>
+          <p>
+            Designed and developed a responsive website with a gallery and booking form.<br>
+            Result: Improved user interaction with visually appealing design.
+          </p>
           <a href="#" class="btn">View Project</a>
         </div>
       </div>
-
     </div>
   </section>
- 
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2 id="skills-title">My <span>Skills</span><span class="heading-underline" id="skills-underline" aria-hidden="true"></span></h2>
+    <div class="skills-list">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>HTML5, CSS3, JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Git, GitHub</li>
+        <li>UI/UX Design (Figma)</li>
+      </ul>
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Team Collaboration</li>
+        <li>Time Management</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Awards / Certificates / Activities Section -->
+  <section id="achievements" class="achievements">
+    <h2 id="achievements-title">Awards & <span>Certificates</span><span class="heading-underline" id="achievements-underline" aria-hidden="true"></span></h2>
+    <ul>
+      <li><strong>Certificate in Web Development</strong> – Online Course, 2024</li>
+      <li><strong>Outstanding Student Award</strong> – Lac Hong University, 2024</li>
+      <li><strong>Volunteer Organizer</strong> – Tech Event at Lac Hong University, 2024</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
   <section id="contact" class="form-section">
-  <h2 id="contact-title">Contact <span>Me</span><span class="heading-underline" id="contact-underline" aria-hidden="true"></span></h2>
+    <h2 id="contact-title">Contact <span>Me</span><span class="heading-underline" id="contact-underline" aria-hidden="true"></span></h2>
     <div class="container">
       <div class="form-group">
-        <input type="text" placeholder="First Name">
-        <input type="text" placeholder="Last Name">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
       </div>
       <div class="form-group">
-        <input type="text" placeholder="Phone number">
-        <input type="email" placeholder="Email Address">
+        <input type="tel" placeholder="Phone Number" pattern="\+?[0-9]{10,12}" required>
+        <input type="email" placeholder="Email Address" required>
       </div>
       <div class="form-group">
-        <textarea placeholder="Your Message"></textarea>
+        <textarea placeholder="Your Message" required></textarea>
       </div>
+      <button type="submit" class="btn">Send Message</button>
     </div>
   </section>
+
+  <!-- Footer -->
   <section class="footer-section">
-    <p>&copy; 2025 Your Website. All rights reserved.</p>
+    <p>&copy; 2025 Nguyen Cao Thanh Danh. All rights reserved.</p>
   </section>
-  
+
   <script src="script.js"></script>
 </body>
 </html>
